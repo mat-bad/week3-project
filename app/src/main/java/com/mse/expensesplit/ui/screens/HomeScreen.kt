@@ -1,6 +1,5 @@
 package com.mse.expensesplit.ui.screens
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -145,11 +144,10 @@ private fun CreateGroupDialog(
         )
     ) {
         androidx.compose.material3.Surface(
-            modifier = Modifier
-                .fillMaxWidth(0.85f)
-                .background(MaterialTheme.colorScheme.surface, MaterialTheme.shapes.large),
+            modifier = Modifier.fillMaxWidth(0.85f),
             shape = MaterialTheme.shapes.large,
-            color = MaterialTheme.colorScheme.surface
+            color = MaterialTheme.colorScheme.surfaceVariant,
+            tonalElevation = Dimens.spacingXs
         ) {
             Column(
                 modifier = Modifier.padding(Dimens.spacingLg),

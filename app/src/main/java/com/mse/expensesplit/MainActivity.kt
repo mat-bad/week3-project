@@ -23,7 +23,10 @@ class MainActivity : ComponentActivity() {
                         })
                     }
                     composable("group/{groupId}") { backStackEntry ->
-                        GroupScreen(groupId = backStackEntry.arguments?.getString("groupId") ?: "")
+                        GroupScreen(
+                            groupId = backStackEntry.arguments?.getString("groupId") ?: "",
+                            onBack = { navController.popBackStack() }
+                        )
                     }
                 }
             }
